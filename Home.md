@@ -18,7 +18,7 @@ The goal of this lab was to use simulation software to verify
 **** I don't remember which multimeter we used ****
 
 # Test Procedures
-![](https://raw.githubusercontent.com/glph223/Lab-3-Circuit-Analysis/760c3f92029daf23653e28a94c4f63dc1f7b32f2/IMG_7119.jpg)
+<img src="https://raw.githubusercontent.com/glph223/Lab-3-Circuit-Analysis/760c3f92029daf23653e28a94c4f63dc1f7b32f2/IMG_7119.jpg" width="100" >
 # Test Results
 ![](https://raw.githubusercontent.com/glph223/BAE305-Sp19-Lab1/master/Screen%20Shot%202019-01-18%20at%209.36.12%20AM.png)
 <img src="https://raw.githubusercontent.com/glph223/BAE305-Sp19-Lab1/master/Screen%20Shot%202019-01-20%20at%2012.54.43%20PM.png" width="500" >
