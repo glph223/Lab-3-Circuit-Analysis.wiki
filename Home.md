@@ -18,6 +18,9 @@ The goal of this lab was to use simulation software to verify
 **** I don't remember which multimeter we used ****
 
 # Test Procedures
+***first circuit board picture***
+<img src="
+***second circuit board picture***
 <img src="https://raw.githubusercontent.com/glph223/Lab-3-Circuit-Analysis/760c3f92029daf23653e28a94c4f63dc1f7b32f2/IMG_7119.jpg" width="300" >
 
 # Test Results
