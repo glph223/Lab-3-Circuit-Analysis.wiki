@@ -3,7 +3,7 @@
 # By: Greta Phillips and Alyssa Kelly
 
 # Summary
-The goal of this lab was to...
+The goal of this lab was to use simulation software to verify 
 
 # Materials
 *
