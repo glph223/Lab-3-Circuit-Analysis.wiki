@@ -1,31 +1,33 @@
 # Lab 3 - Circuit Analysis
 
-# By: Greta Phillips and Alyssa Kelly
+## By: Greta Phillips and Alyssa Kelly
 
-# Summary
+### Summary
 The goal of this lab was to use simulation software to verify 
 
-# Materials
+### Materials
+* several different sizes of resistors
+* wires
+* breadboard
+* simulation software
+
+### Assembly Procedures
 *
 
-# Assembly Procedures
-*
-
-# Test Equipment
+### Test Equipment
 * Global Specialties Model 1301A D.C. Power Supply
 * Fluke 87V Digital Multimeter 
-* Auto Range MY-69 Generic Digital Multimeter
-**** I don't remember which multimeter we used ****
 
-# Test Procedures
+
+### Test Procedure
+
 ***first circuit board picture***
-<img src="
+<img src="https://raw.githubusercontent.com/glph223/Lab-3-Circuit-Analysis/master/IMG_7118.jpg" width="300" >
+
 ***second circuit board picture***
 <img src="https://raw.githubusercontent.com/glph223/Lab-3-Circuit-Analysis/760c3f92029daf23653e28a94c4f63dc1f7b32f2/IMG_7119.jpg" width="300" >
 
-# Test Results
-![](https://raw.githubusercontent.com/glph223/BAE305-Sp19-Lab1/master/Screen%20Shot%202019-01-18%20at%209.36.12%20AM.png)
-<img src="https://raw.githubusercontent.com/glph223/BAE305-Sp19-Lab1/master/Screen%20Shot%202019-01-20%20at%2012.54.43%20PM.png" width="500" >
+### Test Results
 
-# Discussion
-The results of this lab concluded that the testing equipment is working properly. As a group we were able to learn about the testing equipment and how to properly measure resistance, capacitance, power, amplitude, and frequency. 
+
+### Discussion
