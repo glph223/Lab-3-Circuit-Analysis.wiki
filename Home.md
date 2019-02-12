@@ -3,7 +3,7 @@
 ## By: Greta Phillips and Alyssa Kelly
 
 ### Summary
-The goal of this lab was to use simulation software to verify Kirchhoff's Voltage Law (KVL) and apply Thevenin's and superposition theorems to the analysis of an electrical circuit. This lab was broken into 3 different parts. The first part was measuring the voltages of a circuit in series and then comparing the results with the simulation software. This same process was used for a circuit in parallel. We Part three was determining resistances of a potentiometer in series with a resistor.
+The goal of this lab was to use simulation software to verify Kirchhoff's Voltage Law (KVL), Kirchoff's Current Law (KCL) and apply Thevenin's and superposition theorems to the analysis of some simple series and parallel electrical circuits. This lab was broken into 3 different parts. The first part involved measuring the voltages of a circuit in series and then comparing the results with the values obtained from the simulation software. This same process was used for a circuit in parallel.Part three consisted of determining several possible resistances of a potentiometer in series with a resistor in a voltage divider circuit.
 
 ### Materials
 * several different sizes of resistors
