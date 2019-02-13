@@ -13,7 +13,7 @@ The goal of this lab was to use simulation software to verify Kirchhoff's Voltag
 
 ### Assembly Procedures
 #### Part 1:
-
+![](https://github.com/glph223/Lab-3-Circuit-Analysis/blob/master/IMG_0085.jpg)
 ***first circuit board picture***
 <img src="https://raw.githubusercontent.com/glph223/Lab-3-Circuit-Analysis/master/IMG_7118.jpg" width="300" >
 
