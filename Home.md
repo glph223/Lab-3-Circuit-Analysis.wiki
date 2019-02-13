@@ -47,10 +47,17 @@ Test procedure for Part 2 is the same as Part 1, however the circuit under consi
 #### Part 3: Potentiometer
 Given a sensor that ranges from 0-19.65kOhms and a 14.1V input voltage, determine the correct resistance 'R?' to place in series with the sensor 'Rpot' to yield a voltage output between 0-5V across the sensor. 
 
-A circuit was constructed with a sensor ranging from  0-19.65kOhms, an input voltage of 14.1 V, and a potentiometer. Calculations were performed using the voltage divider equation to determine the required resistance to 
+A circuit was constructed with a sensor ranging from  0-19.65kOhms, an input voltage of 14.1 V, and a potentiometer. Calculations were performed using the voltage divider equation to determine the required resistance of the resistor to yield a voltage output between 0-5 Volts. 
+
 ### Test Results
 *** Part 1 and 2 work ***
 ![](https://raw.githubusercontent.com/glph223/Lab-3-Circuit-Analysis/master/IMG_0087.jpg)
 *** Part 3 work ***
 ![](https://raw.githubusercontent.com/glph223/Lab-3-Circuit-Analysis/master/IMG_0088.jpg)
 ### Discussion
+Calculations for Question 1 in the lab manual are shown in the Test Results section. These calculations for circuit 2 are valid due to Kirchoff's Current Law stating that the sum of the currents going into the node is equal to the sum of the currents leaving a node. 
+
+
+Question 2 refers to the branches present in circuit 2. These branches are shown in the Test Results section. Branches 1 and 2 have the same voltage, and branches 3 and 4 have the same voltage. Question 3 refers to the difference in voltage across some branches. There is a difference in voltage across some branches because voltages across parallel elements (with no other elements between them) are the same. Introducing an element, and therefore a new node, between elements in parallel, the voltage across the branches after the introduction of the element will not be the same as those before. 
+
+Question 4 through question 7 have to do with the potentiometer circuit. Calculations for Questions 4-6 are shown in Part 3 of the Test Results section.
