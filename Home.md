@@ -47,6 +47,7 @@ Test procedure for Part 2 is the same as Part 1, however the circuit under consi
 #### Part 3: Potentiometer
 Given a sensor that ranges from 0-19.65kOhms and a 14.1V input voltage, determine the correct resistance 'R?' to place in series with the sensor 'Rpot' to yield a voltage output between 0-5V across the sensor. 
 
+A circuit was constructed with a sensor ranging from  0-19.65kOhms, an input voltage of 14.1 V, and a potentiometer. Calculations were performed using the voltage divider equation to determine the required resistance to 
 ### Test Results
 *** Part 1 and 2 work ***
 ![](https://raw.githubusercontent.com/glph223/Lab-3-Circuit-Analysis/master/IMG_0087.jpg)
