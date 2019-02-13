@@ -29,5 +29,6 @@ The goal of this lab was to use simulation software to verify Kirchhoff's Voltag
 
 
 ### Test Results
+![](https://raw.githubusercontent.com/glph223/Lab-3-Circuit-Analysis/master/IMG_0087.jpg)
 ![](https://raw.githubusercontent.com/glph223/Lab-3-Circuit-Analysis/master/IMG_0088.jpg)
 ### Discussion
