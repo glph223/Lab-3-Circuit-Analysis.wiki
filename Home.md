@@ -60,4 +60,4 @@ Calculations for Question 1 in the lab manual are shown in the Test Results sect
 
 Question 2 refers to the branches present in circuit 2. These branches are shown in the Test Results section. Branches 1 and 2 have the same voltage, and branches 3 and 4 have the same voltage. Question 3 refers to the difference in voltage across some branches. There is a difference in voltage across some branches because voltages across parallel elements (with no other elements between them) are the same. Introducing an element, and therefore a new node, between elements in parallel, the voltage across the branches after the introduction of the element will not be the same as those before. 
 
-Question 4 through question 7 have to do with the potentiometer circuit. Calculations for Questions 4-6 are shown in Part 3 of the Test Results section.
+Question 4 through question 7 have to do with the potentiometer circuit. Calculations for Questions 4-6 are shown in Part 3 of the Test Results section. In Question 7, because the current in the circuit is < 0.4mA, yes the sensor will work in the circuit. 
