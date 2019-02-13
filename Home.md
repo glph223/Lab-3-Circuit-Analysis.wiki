@@ -43,6 +43,7 @@ The circuit from Part 1 of the Assembly Procedures was built on PartSim as well 
 #### Part 2: Parallel
 Test procedure for Part 2 is the same as Part 1, however the circuit under consideration is pictured in Part 2 Assembly Procedures. Voltage probes were used to measure the voltage drop across all resistors on the physical breadboard and results were verified by the simulation in PartSim. Physical current values were unable to be obtained due to a lack of physical current measurement device. Current measurements were obtained only from PartSim. Values for voltage from both the physical circuit and the simulated circuit were compared and no statistically significant differences in values were noted.   
 ![](https://raw.githubusercontent.com/glph223/Lab-3-Circuit-Analysis/master/Lab%203%20Part%202a.png)
+![](https://raw.githubusercontent.com/glph223/Lab-3-Circuit-Analysis/master/Lab%203%20Part%202b.png)
 
 #### Part 3: Potentiometer
 Given a sensor that ranges from 0-19.65kOhms and a 14.1V input voltage, determine the correct resistance 'R?' to place in series with the sensor 'Rpot' to yield a voltage output between 0-5V across the sensor. 
