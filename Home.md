@@ -24,10 +24,10 @@ _figure 2_
 #### Part 2:
 The circuit for resistors in parallel was assembled in PartSim and on a breadboard as shown in figure 3 and 4.
 
-<img src="
+<img src="https://raw.githubusercontent.com/glph223/Lab-3-Circuit-Analysis/master/IMG_0086.jpg" width="600" >
 _figure 3_
 
-<img src="https://raw.githubusercontent.com/glph223/Lab-3-Circuit-Analysis/760c3f92029daf23653e28a94c4f63dc1f7b32f2/IMG_7119.jpg" width="400" >
+<img src="https://raw.githubusercontent.com/glph223/Lab-3-Circuit-Analysis/760c3f92029daf23653e28a94c4f63dc1f7b32f2/IMG_7119.jpg" width="500" >
 _figure 4_
 
 ### Test Equipment
