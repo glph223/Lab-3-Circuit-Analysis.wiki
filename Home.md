@@ -17,6 +17,8 @@ The goal of this lab was to use simulation software to verify Kirchhoff's Voltag
 ***first circuit board picture***
 <img src="https://raw.githubusercontent.com/glph223/Lab-3-Circuit-Analysis/master/IMG_7118.jpg" width="300" >
 
+#### Part 2:
+![](https://github.com/glph223/Lab-3-Circuit-Analysis/blob/master/IMG_0086.jpg)
 ***second circuit board picture***
 <img src="https://raw.githubusercontent.com/glph223/Lab-3-Circuit-Analysis/760c3f92029daf23653e28a94c4f63dc1f7b32f2/IMG_7119.jpg" width="300" >
 ### Test Equipment
