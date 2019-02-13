@@ -10,6 +10,7 @@ The goal of this lab was to use simulation software (PartSim) to verify Kirchhof
 * wires
 * breadboard
 * simulation software
+* voltage probes
 
 ### Assembly Procedures
 
@@ -36,11 +37,11 @@ _figure 4_
 
 ### Test Procedure
 #### Part 1: Series
-I can't word this without writing me and we so we can either write this together later or would you mind writing it? but pretty much talk about how we ran the simulation on partsim and then how we used the multimeter and used the voltage probes in parallel with the resistors to determine the voltage across each resistor and compared the values as follows.
+The circuit from Part 1 of the Assembly Procedures was built on PartSim as well as on a breadboard. Using voltage probes, the voltage drop across each resistor was measured on the breadboard. Voltage values across each resistor were also obtained from the PartSim simulation. The lab manual instructs a measurement of the current in the circuit using a current probe. However, due to a lack of a functional current measurement source, current was not measured in the physical circuit. Although current was not able to be physically measured, current in the circuit was measured in the PartSim simulator. The voltages obtained from the physical breadboard and the voltages obtained from the simulator were compared, and no statistically significant differences were noted in the values. 
 *** insert table of values from part 1 ***
 
 #### Part 2: Parallel
-part 2 is the same as part one just with a parallel  circuit.
+Test procedure for Part 2 is the same as Part 1, however the circuit under consideration is pictured in Part 2 Assembly Procedures. Voltage probes were used to measure the voltage drop across all resistors on the physical breadboard and results were verified by the simulation in PartSim. Physical current values were unable to be obtained due to a lack of physical current measurement device. Current measurements were obtained only from PartSim. Values for voltage from both the physical circuit and the simulated circuit were compared and no statistically significant differences in values were noted.   
 *** insert table of values from part 2 ***
 
 #### Part 3: Potentiometer
