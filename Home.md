@@ -35,7 +35,16 @@ _figure 4_
 * Fluke 87V Digital Multimeter 
 
 ### Test Procedure
+#### Part 1: Series
+I can't word this without writing me and we so we can either write this together later or would you mind writing it? but pretty much talk about how we ran the simulation on partsim and then how we used the multimeter and used the voltage probes in parallel with the resistors to determine the voltage across each resistor and compared the values as follows.
+*** insert table of values from part 1 ***
 
+#### Part 2: Parallel
+part 2 is the same as part one just with a parallel  circuit.
+*** insert table of values from part 2 ***
+
+#### Part 3: Potentiometer
+Given a sensor that ranges from 0-19.65kOhms and a 14.1V input voltage, determine the correct resistance 'R?' to place in series with the sensor 'Rpot' to yield a voltage output between 0-5V across the sensor. 
 
 ### Test Results
 *** Part 1 and 2 work ***
